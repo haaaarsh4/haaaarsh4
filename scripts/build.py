@@ -62,7 +62,7 @@ def terminal():
             ("$", "cat stack.yml"), ("code", "Python, JS, TS, C/C++, Java"), ("more", "Go, Haskell, R, SQL, Bash"),
             ("web", "React, Next.js, Angular"), ("server", "Node, Django, Flask, FastAPI"), (" ", "Spring, .NET"),
             ("ml", "PyTorch, TensorFlow, Keras"), (" ", "scikit-learn, OpenCV, HF"), ("devops", "Docker, Kubernetes, AWS"),
-            (" ", "Git, GH Actions, Jenkins"), ("speaks", "English, Spanish"), None,
+            (" ", "Git, GH Actions, Jenkins"), ("speaks", "English, Hindi"), None,
             ("$", "./goals.sh"), ("", "→ ship production-ready projects"), ("", "→ contribute to open source")]
     y = 66
     for i, row in enumerate(rows):
