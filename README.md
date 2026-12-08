@@ -2,11 +2,11 @@
 
 <img src="https://raw.githubusercontent.com/haaaarsh4/haaaarsh4/output/banner.svg" width="100%" alt="Harsh Upadhyay" />
 
-<br /><br />
+<br />
 
 <img src="https://raw.githubusercontent.com/haaaarsh4/haaaarsh4/output/dashboard.svg" width="100%" alt="About me and my GitHub stats" />
 
-<br /><br />
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haaaarsh4/haaaarsh4/output/snake-dark.svg" />
