@@ -50,7 +50,7 @@ def banner():
             b.append(f'<rect x="{left+x*pitch:.0f}" y="{24+y*pitch}" width="8" height="8" rx="2" fill="{fill}"/>')
     b.append('<g class="sn">' + "".join(f'<rect x="{i*10}" y="{124}" width="8" height="8" rx="3" fill="purple"/>' for i in range(5)) + '</g>')
     b.append(text(450, 168, "Full-stack developer and machine learning engineer", 16, "#e6edf3", extra='text-anchor="middle"'))
-    b.append(text(450, 188, "Computer science co-op at McMaster University, Toronto", 12, MUTED, extra='text-anchor="middle"'))
+    b.append(text(450, 188, "Computer science co-op at McMaster University", 12, MUTED, extra='text-anchor="middle"'))
     return svg(900, 224, "".join(b), "Harsh Upadhyay, full-stack developer and ML engineer")
 
 def terminal():
